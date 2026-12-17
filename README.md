@@ -4,7 +4,9 @@ Choose a classifier cutoff by comparing false positive and missed detection cost
 
 **CLASSIFICATION** · Vanilla JavaScript · Local processing · No dependencies
 
-## Run
+**[Launch interactive demo ↗](https://jadon0509.github.io/Threshold-Studio/)**
+
+## Run offline
 
 Download [index.html](index.html) using GitHub's Download raw file button and open it in a modern browser. The sample runs immediately. Edit the input and click **Run analysis**. **Reset sample** restores the example.
 
